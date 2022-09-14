@@ -27,7 +27,7 @@ Front-End
         Database
 * Firebase (google solutions, also handles authentication, can be easy to learn)
 
-**Selection: ** Front-End – REACT & Database - Firebase
+**Selection:** Front-End – REACT & Database - Firebase
 
 **Ideas/Brainstorm:**
 
