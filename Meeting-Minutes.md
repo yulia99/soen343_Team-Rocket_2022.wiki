@@ -24,7 +24,7 @@ Front-End
 * MUI (for front-end can be a good idea)
 * Front-end will be REACT 
 
-        Database
+Database
 * Firebase (google solutions, also handles authentication, can be easy to learn)
 
 **Selection:** Front-End – REACT & Database - Firebase
