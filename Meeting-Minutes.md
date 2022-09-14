@@ -1,1 +1,3 @@
-## Meeting #1 September 13th, 2022
+## Meeting #1 
+**Date:** September 13th, 2022
+
