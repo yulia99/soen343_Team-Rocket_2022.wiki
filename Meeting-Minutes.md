@@ -2,7 +2,9 @@
 ## Meeting #1, September 13th, 2022
 
 **Date:** September 13th, 2022
+
 **Attendance: **Christos, Emanuelle, Melisa, Alexandra, Yulia, Saad, Olivier, Dimitry
+
 **Review of actions:** Discuss and prepare for Phase #1, discuss the problem and find what the team wants to do, decide on the front-end, back-end and database and discuss team  members interests for the project
 
 **Discussion:**
