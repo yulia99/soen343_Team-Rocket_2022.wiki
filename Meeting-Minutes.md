@@ -3,9 +3,9 @@
 
 **Date:** September 13th, 2022
 
-**Attendance: **Christos, Emanuelle, Melisa, Alexandra, Yulia, Saad, Olivier, Dimitry
+**Attendance:** Christos, Emanuelle, Melisa, Alexandra, Yulia, Saad, Olivier, Dimitry
 
-**Review of actions:** Discuss and prepare for Phase #1, discuss the problem and find what the team wants to do, decide on the front-end, back-end and database and discuss team  members interests for the project
+**Review of actions:** Discuss and prepare for Phase #1, discuss the problem and find what the team wants to do, decide on the front-end, back-end and database and discuss team members' interests for the project
 
 **Discussion:**
 * For Phase #1 we must define these parts
@@ -44,7 +44,7 @@ Database
 Software for reports --> we will use google docs for Phase 1
 
 **Team Organization:**
-Work in mini teams and manage it so that people learn from each other,
+Work in mini teams and manage it, so that people learn from each other,
 Front-end: TBD
 Back-end: TBD
 Database: TBD
