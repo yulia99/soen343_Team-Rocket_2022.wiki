@@ -1,8 +1,6 @@
 # PHASE I
 ## Meeting #1, September 13th, 2022
 
-**Date:** September 13th, 2022
-
 **Attendance:** Christos, Emanuelle, Melisa, Alexandra, Yulia, Saad, Olivier, Dimitry
 
 **Review of actions:** Discuss and prepare for Phase #1, discuss the problem and find what the team wants to do, decide on the front-end, back-end and database and discuss team members' interests for the project
@@ -57,3 +55,52 @@ Database: TBD
 * Ask professor a question for our volunteer idea
 * Finalize problem by 9/14/2022
 
+## Meeting #2, September 15th, 2022
+
+**Attendance:** Emanuelle, Melisa, Alexandra, Yulia, Saad, Dimitry, Aida, Christos
+
+**Discussion:**
+
+* Reviewed our idea based on the professor's and TA's feedback
+* Discussed and agreed on the new project idea idea 
+* Assigned a section from Phase 1 to each member of the team
+
+**Conclusions:**
+* The team will proceed with a sports community platform to allow people to find sports with, while satisfying all the required features
+* The additional feature will be posting "advertisings" by a member who is looking for a player or offers private lessons
+* Determined that the work breakdown of the Phase 1 report will be as such:
+1.1 Yulia + Olivier
+1.2 Alexandra
+1.3 Olivier
+1.4 Christos
+1.5 Saad
+1.6 Emanuelle
+2.0 Aida
+3.0 Dzmitry
+4.0 Melisa
+* The team will have a meeting on Sunday evening, time TBD
+
+**Actions for next meeting:**
+* Complete your part in the report
+
+## Meeting #3, September 19th, 2022
+
+**Attendance:** Emanuelle, Melisa, Alexandra, Yulia, Saad, Olivier, Dimitry. Aida
+
+**Discussion:**
+
+* Reviewed all the diagrams and collected feedback from all present team members
+* Clarified any outstanding questions
+* Discussed what else needs to be completed for Phase 1 and the deadline
+
+**Conclusions:**
+* Each member will read over the preliminary completed report and leave comments
+* Everyone to complete review by Tuesday evening, September 20th 
+* Yulia will update meeting minutes
+* Members who have questions about diagrams, will attend tomorrow's Q&A session with TA
+* There will be a brief meeting on Wednesday after class during which project will be submitted
+
+**Actions for next meeting:**
+* Complete report review individually
+* Read over other comments and rectify it if there is a common agreement
+* Communicate with the team about any uncertain comment
